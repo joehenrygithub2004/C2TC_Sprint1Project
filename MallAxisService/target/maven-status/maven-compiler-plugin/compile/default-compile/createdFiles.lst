@@ -1,0 +1,6 @@
+com\devmart\mallaxisservice\MallUnitEntity.class
+com\devmart\mallaxisservice\MallAxisSecurityConfig.class
+com\devmart\mallaxisservice\MallAxisRepository.class
+com\devmart\mallaxisservice\MallAxisServiceApplication.class
+com\devmart\mallaxisservice\MallAxisController.class
+com\devmart\mallaxisservice\MallAxisService.class
